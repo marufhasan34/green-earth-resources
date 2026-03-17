@@ -69,9 +69,9 @@
       </nav>
       <!-- navbar  -->
       <!-- banner section start -->
-        <div class="bg-[url('./images/banner.png')] h-[400px] bg-cover bg-center">
-
-        </div>
+      <div
+        class="bg-[url('./images/banner.png')] h-[400px] bg-cover bg-center"
+      ></div>
       <!-- banner section end -->
     </header>
     <main class="container mx-auto">
@@ -169,7 +169,102 @@
         </div>
       </dialog>
       <!-- modal -->
+
+      <!-- about section -->
+      <section>
+        <h2 class="text-2xl font-semibold text-center mt-14 mb-7">
+          About the Campaign
+        </h2>
+        <div class="flex gap-7 items-center max-w-[1090px] mx-auto">
+          <img src="./images/Rectangle 4.png" alt="" />
+          <div>
+            <p>
+              Green Earth is a global tree plantation initiative dedicated to
+              fighting climate change. Since our start, we’ve planted over
+              500,000 trees worldwide. By joining our campaign, you help restore
+              forests, create habitats for wildlife, and combat global warming.
+            </p>
+            <ul class="list-disc pl-5 pt-5">
+              <li>Restoration of natural habitats</li>
+              <li>Improvement of air quality</li>
+              <li>Support for local communities</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <!-- about section -->
+      <!-- impact section -->
+      <section class="bg-[#cff0dc] p-10 my-20">
+        <h2 class="text-2xl font-semibold text-center mt-14 mb-7">
+          Our impact
+        </h2>
+        <div class="flex justify-between gap-8">
+          <div class="card card-body bg-white shadow-2xl text-center">
+            <h3 class="font-semibold text-3xl text-green-500">500+</h3>
+            <p>Trees Planted</p>
+          </div>
+          <div class="card card-body bg-white shadow-2xl text-center">
+            <h3 class="font-semibold text-3xl text-green-500">120+</h3>
+            <p>Communities Involved</p>
+          </div>
+          <div class="card card-body bg-white shadow-2xl text-center">
+            <h3 class="font-semibold text-3xl text-green-500">30+</h3>
+            <p>Countries Reached</p>
+          </div>
+        </div>
+      </section>
+      <!-- impact section -->
     </main>
+
+    <footer class="bg-[#166534]">
+      <div class="min-h-screen bg-green-800 flex items-center justify-center">
+        <div
+          class="bg-green-700 p-8 rounded-lg w-full max-w-md text-center shadow-lg"
+        >
+          <h2
+            class="text-white text-xl font-semibold mb-6 border-green-400 pb-2"
+          >
+            Plant a Tree Today
+          </h2>
+
+          <form class="space-y-4">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="input input-bordered w-full"
+            />
+
+            <input
+              type="email"
+              placeholder="Your Email Address"
+              class="input input-bordered w-full"
+            />
+
+            <select class="select select-bordered w-full">
+              <option disabled selected>Number of Trees</option>
+              <option>1 Tree</option>
+              <option>5 Trees</option>
+              <option>10 Trees</option>
+            </select>
+
+            <button
+              class="btn bg-yellow-400 text-green-700 hover:bg-yellow-500 w-full rounded-full"
+            >
+              Donate Now
+            </button>
+          </form>
+        </div>
+      </div>
+      
+       <div class="footer sm:footer-horizontal footer-center text-white text-base-content p-4">
+         <aside>
+          <p>
+           © 2025 Green Earth. All Rights Reserved.
+          </p>
+        </aside>
+       </div>
+      
+    </footer>
 
     <script src="./script.js"></script>
   </body>
